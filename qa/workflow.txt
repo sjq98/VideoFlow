@@ -1,0 +1,8 @@
++2.4s  2026-12-23T02:49:01.379690+08:00 Chrome 159.0.8154.113
++4.2s  CSV import, 2 accepted, 1 unique PNG matched, 1 missing, 3 rejected incl duplicate SKU
++5.2s  Price and template persisted across refresh
++7.6s  Review, preview, seek and mute
++8.1s  Missing image job failed in real queue
++39.0s  Both jobs succeeded after single-item repair and retry
++40.1s  MP4 download fully decoded and ZIP verified (2 MP4, 2 SRT)
++41.7s  Mobile edit/delete, independent demo scope, keyboard focus, 390px viewport, zero page errors

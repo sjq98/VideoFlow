@@ -1,0 +1,747 @@
+{
+  "verified": "2026-12-23T02:55:01.808233+08:00",
+  "elapsed_seconds": 30.31,
+  "batch": "6a76c3e13a8344c082a78efa93aeb21f",
+  "zip": "20 files verified byte-for-byte",
+  "results": [
+    {
+      "name": "VF01_zh_film_b1babc3835.mp4",
+      "bytes": 8724157,
+      "sha256": "1028ea7c95414b86b2181f603fc13d4d942aa1a3bd45e64b45feac627134ef8c",
+      "duration": 13.833333,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 332,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.19,
+      "peak_db": -4.82,
+      "decode": "passed",
+      "sku": "VF01",
+      "template": "film",
+      "language": "zh",
+      "render_seconds": 16.61,
+      "tail_seconds": 1.452,
+      "cues": [
+        {
+          "text": "拉开拉环，听见夏天。",
+          "start": 0.56,
+          "end": 2.9337,
+          "audio_correlation": 0.999311,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "细密气泡，带出明亮的血橙果香。",
+          "start": 3.1138,
+          "end": 6.5264,
+          "audio_correlation": 0.99992,
+          "caption_first_frame_ms": 11.25
+        },
+        {
+          "text": "加几块冰，配一片鲜橙。",
+          "start": 6.7064,
+          "end": 9.3442,
+          "audio_correlation": 0.999895,
+          "caption_first_frame_ms": 1.96
+        },
+        {
+          "text": "把午后的清爽，装进这一罐。",
+          "start": 9.5242,
+          "end": 12.381,
+          "audio_correlation": 0.999854,
+          "caption_first_frame_ms": 17.46
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 29,
+          "mean_abs_error": 3.725
+        },
+        {
+          "frame": 140,
+          "mean_abs_error": 3.96
+        },
+        {
+          "frame": 221,
+          "mean_abs_error": 3.783
+        },
+        {
+          "frame": 318,
+          "mean_abs_error": 3.87
+        }
+      ]
+    },
+    {
+      "name": "VF02_en_print_95bc18bab0.mp4",
+      "bytes": 3502778,
+      "sha256": "e0034344a177a27a913c70fe73c0326333225e6aebf5c74925a6b84f58c32060",
+      "duration": 10.5,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 252,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.74,
+      "peak_db": -3.21,
+      "decode": "passed",
+      "sku": "VF02",
+      "template": "print",
+      "language": "en",
+      "render_seconds": 12.203,
+      "tail_seconds": 1.51,
+      "cues": [
+        {
+          "text": "What does golden hour smell like?",
+          "start": 0.56,
+          "end": 2.3173,
+          "audio_correlation": 0.998974,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "Warm amber, with a touch of cedar.",
+          "start": 2.4973,
+          "end": 4.4773,
+          "audio_correlation": 0.999694,
+          "caption_first_frame_ms": 2.67
+        },
+        {
+          "text": "One spray on your scarf before you leave.",
+          "start": 4.6573,
+          "end": 6.7184,
+          "audio_correlation": 0.999811,
+          "caption_first_frame_ms": 9.38
+        },
+        {
+          "text": "A hint of sunset, all evening long.",
+          "start": 6.8984,
+          "end": 8.9898,
+          "audio_correlation": 0.999739,
+          "caption_first_frame_ms": 18.25
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 22,
+          "mean_abs_error": 3.569
+        },
+        {
+          "frame": 106,
+          "mean_abs_error": 3.577
+        },
+        {
+          "frame": 168,
+          "mean_abs_error": 3.459
+        },
+        {
+          "frame": 241,
+          "mean_abs_error": 3.556
+        }
+      ]
+    },
+    {
+      "name": "VF03_zh_beat_b58a1a7f4d.mp4",
+      "bytes": 5624142,
+      "sha256": "4855cd772a6c44d281c9f2b82eefdc007bf9695c7bc45d5ac325e2d3a882637a",
+      "duration": 13.666667,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 328,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.25,
+      "peak_db": -4.9,
+      "decode": "passed",
+      "sku": "VF03",
+      "template": "beat",
+      "language": "zh",
+      "render_seconds": 14.922,
+      "tail_seconds": 1.45,
+      "cues": [
+        {
+          "text": "先别急着看屏幕。",
+          "start": 0.56,
+          "end": 2.5134,
+          "audio_correlation": 0.998741,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "把眼睛贴近取景框，对准那一抹蓝。",
+          "start": 2.6934,
+          "end": 6.5454,
+          "audio_correlation": 0.999242,
+          "caption_first_frame_ms": 14.96
+        },
+        {
+          "text": "按下橙色快门。",
+          "start": 6.7254,
+          "end": 8.6003,
+          "audio_correlation": 0.999402,
+          "caption_first_frame_ms": 24.62
+        },
+        {
+          "text": "等胶片洗出来，再收一次惊喜。",
+          "start": 8.7803,
+          "end": 12.2169,
+          "audio_correlation": 0.999598,
+          "caption_first_frame_ms": 11.33
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 29,
+          "mean_abs_error": 3.399
+        },
+        {
+          "frame": 138,
+          "mean_abs_error": 3.548
+        },
+        {
+          "frame": 218,
+          "mean_abs_error": 3.92
+        },
+        {
+          "frame": 314,
+          "mean_abs_error": 3.431
+        }
+      ]
+    },
+    {
+      "name": "VF04_en_print_a07eef103e.mp4",
+      "bytes": 2388203,
+      "sha256": "6979f2f845baad792ef39ac6dfc4cefc309a2fd4275127a93845fb9fafda91c1",
+      "duration": 10.791667,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 259,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.66,
+      "peak_db": -3.18,
+      "decode": "passed",
+      "sku": "VF04",
+      "template": "print",
+      "language": "en",
+      "render_seconds": 11.156,
+      "tail_seconds": 1.465,
+      "cues": [
+        {
+          "text": "Turn the page, then turn down the lights.",
+          "start": 0.56,
+          "end": 2.8072,
+          "audio_correlation": 0.999475,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "A soft glow falls across your book.",
+          "start": 2.9872,
+          "end": 5.0556,
+          "audio_correlation": 0.999792,
+          "caption_first_frame_ms": 12.79
+        },
+        {
+          "text": "The green dome keeps the bulb out of sight.",
+          "start": 5.2356,
+          "end": 7.4936,
+          "audio_correlation": 0.999802,
+          "caption_first_frame_ms": 14.42
+        },
+        {
+          "text": "Stay up for one more chapter.",
+          "start": 7.6736,
+          "end": 9.3265,
+          "audio_correlation": 0.999777,
+          "caption_first_frame_ms": 34.71
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 23,
+          "mean_abs_error": 3.712
+        },
+        {
+          "frame": 109,
+          "mean_abs_error": 3.632
+        },
+        {
+          "frame": 172,
+          "mean_abs_error": 3.723
+        },
+        {
+          "frame": 248,
+          "mean_abs_error": 3.653
+        }
+      ]
+    },
+    {
+      "name": "VF05_zh_beat_5ccc8030f8.mp4",
+      "bytes": 8869068,
+      "sha256": "151340255eb543df304c417acd6ccb77452a7e0135a52f0d45a319975ff5bcb7",
+      "duration": 13.458333,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 323,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.19,
+      "peak_db": -4.76,
+      "decode": "passed",
+      "sku": "VF05",
+      "template": "beat",
+      "language": "zh",
+      "render_seconds": 23.812,
+      "tail_seconds": 1.456,
+      "cues": [
+        {
+          "text": "给今晚的晚餐，挑一张唱片。",
+          "start": 0.56,
+          "end": 3.531,
+          "audio_correlation": 0.999756,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "转动金色旋钮，让音量刚刚好。",
+          "start": 3.711,
+          "end": 6.8354,
+          "audio_correlation": 0.999899,
+          "caption_first_frame_ms": 39.0
+        },
+        {
+          "text": "蓝牙连接，少一根线。",
+          "start": 7.0154,
+          "end": 9.3395,
+          "audio_correlation": 0.999919,
+          "caption_first_frame_ms": 26.25
+        },
+        {
+          "text": "餐桌旁，也能有现场感。",
+          "start": 9.5195,
+          "end": 12.0028,
+          "audio_correlation": 0.999841,
+          "caption_first_frame_ms": 22.12
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 28,
+          "mean_abs_error": 3.601
+        },
+        {
+          "frame": 136,
+          "mean_abs_error": 3.649
+        },
+        {
+          "frame": 215,
+          "mean_abs_error": 3.98
+        },
+        {
+          "frame": 309,
+          "mean_abs_error": 3.431
+        }
+      ]
+    },
+    {
+      "name": "VF06_en_film_30a758243b.mp4",
+      "bytes": 5957569,
+      "sha256": "122f747e00695325bbb75d0b8fbfcc22d22aa4b94c6856973ff5732e789bdaeb",
+      "duration": 11.708333,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 281,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.5,
+      "peak_db": -2.71,
+      "decode": "passed",
+      "sku": "VF06",
+      "template": "film",
+      "language": "en",
+      "render_seconds": 13.234,
+      "tail_seconds": 1.453,
+      "cues": [
+        {
+          "text": "Keep your morning routine simple.",
+          "start": 0.56,
+          "end": 2.648,
+          "audio_correlation": 0.999634,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "Use the dropper to measure a few drops.",
+          "start": 2.828,
+          "end": 5.3891,
+          "audio_correlation": 0.999693,
+          "caption_first_frame_ms": 5.29
+        },
+        {
+          "text": "Pat gently onto damp skin.",
+          "start": 5.5691,
+          "end": 7.6571,
+          "audio_correlation": 0.99972,
+          "caption_first_frame_ms": 14.21
+        },
+        {
+          "text": "Follow with your favorite moisturizer.",
+          "start": 7.8371,
+          "end": 10.2557,
+          "audio_correlation": 0.999818,
+          "caption_first_frame_ms": 37.88
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 25,
+          "mean_abs_error": 3.745
+        },
+        {
+          "frame": 118,
+          "mean_abs_error": 3.861
+        },
+        {
+          "frame": 187,
+          "mean_abs_error": 3.934
+        },
+        {
+          "frame": 269,
+          "mean_abs_error": 3.841
+        }
+      ]
+    },
+    {
+      "name": "VF07_zh_film_4192d2e2c6.mp4",
+      "bytes": 6579260,
+      "sha256": "3c9cc04c74f40390864bd0776496cde0a745be14771f94610d6e1bb3eb65ae19",
+      "duration": 13.375,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 321,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.21,
+      "peak_db": -4.32,
+      "decode": "passed",
+      "sku": "VF07",
+      "template": "film",
+      "language": "zh",
+      "render_seconds": 15.484,
+      "tail_seconds": 1.469,
+      "cues": [
+        {
+          "text": "清晨第一杯，给自己多留点时间。",
+          "start": 0.56,
+          "end": 3.8941,
+          "audio_correlation": 0.998235,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "圆润的杯口，宽宽的把手。",
+          "start": 4.0741,
+          "end": 6.7579,
+          "audio_correlation": 0.999959,
+          "caption_first_frame_ms": 9.25
+        },
+        {
+          "text": "倒入刚冲好的咖啡。",
+          "start": 6.9379,
+          "end": 8.8863,
+          "audio_correlation": 0.999937,
+          "caption_first_frame_ms": 20.46
+        },
+        {
+          "text": "把这一抹暖黄，捧在手心。",
+          "start": 9.0663,
+          "end": 11.906,
+          "audio_correlation": 0.999925,
+          "caption_first_frame_ms": 17.04
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 28,
+          "mean_abs_error": 3.806
+        },
+        {
+          "frame": 135,
+          "mean_abs_error": 3.68
+        },
+        {
+          "frame": 213,
+          "mean_abs_error": 3.674
+        },
+        {
+          "frame": 308,
+          "mean_abs_error": 3.748
+        }
+      ]
+    },
+    {
+      "name": "VF08_en_print_b49520cae4.mp4",
+      "bytes": 3319627,
+      "sha256": "46d03d31b98a51c224d7b90c1acbf6994a73821947778d607c655df1913a1f41",
+      "duration": 10.5,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 252,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.89,
+      "peak_db": -2.91,
+      "decode": "passed",
+      "sku": "VF08",
+      "template": "print",
+      "language": "en",
+      "render_seconds": 11.328,
+      "tail_seconds": 1.81,
+      "cues": [
+        {
+          "text": "Your afternoon matcha starts here.",
+          "start": 0.56,
+          "end": 2.4654,
+          "audio_correlation": 0.999618,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "Sift a spoonful into a warm bowl.",
+          "start": 2.6454,
+          "end": 4.5858,
+          "audio_correlation": 0.999697,
+          "caption_first_frame_ms": 21.29
+        },
+        {
+          "text": "Add water and whisk in a zigzag.",
+          "start": 4.7658,
+          "end": 6.6108,
+          "audio_correlation": 0.999736,
+          "caption_first_frame_ms": 25.83
+        },
+        {
+          "text": "Watch a fine layer of foam appear.",
+          "start": 6.7908,
+          "end": 8.6904,
+          "audio_correlation": 0.999813,
+          "caption_first_frame_ms": 0.88
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 22,
+          "mean_abs_error": 3.699
+        },
+        {
+          "frame": 106,
+          "mean_abs_error": 3.791
+        },
+        {
+          "frame": 168,
+          "mean_abs_error": 3.8
+        },
+        {
+          "frame": 241,
+          "mean_abs_error": 3.686
+        }
+      ]
+    },
+    {
+      "name": "VF09_zh_beat_5d559d6755.mp4",
+      "bytes": 4824939,
+      "sha256": "b3d97874519a04b32f7aa90d20070186590c5c12546ab8763ddd3ebc09d305f1",
+      "duration": 13.666667,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 328,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.21,
+      "peak_db": -3.78,
+      "decode": "passed",
+      "sku": "VF09",
+      "template": "beat",
+      "language": "zh",
+      "render_seconds": 17.594,
+      "tail_seconds": 1.458,
+      "cues": [
+        {
+          "text": "抬起头，就能看见时间。",
+          "start": 0.56,
+          "end": 3.3145,
+          "audio_correlation": 0.999534,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "浅紫外壳，衬着奶油白表盘。",
+          "start": 3.4945,
+          "end": 6.703,
+          "audio_correlation": 0.999536,
+          "caption_first_frame_ms": 5.46
+        },
+        {
+          "text": "一根橘红色秒针，轻轻走过。",
+          "start": 6.883,
+          "end": 9.9346,
+          "audio_correlation": 0.999239,
+          "caption_first_frame_ms": 33.71
+        },
+        {
+          "text": "让手机离书桌远一点。",
+          "start": 10.1146,
+          "end": 12.2083,
+          "audio_correlation": 0.999628,
+          "caption_first_frame_ms": 10.38
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 29,
+          "mean_abs_error": 3.491
+        },
+        {
+          "frame": 138,
+          "mean_abs_error": 3.577
+        },
+        {
+          "frame": 218,
+          "mean_abs_error": 4.105
+        },
+        {
+          "frame": 314,
+          "mean_abs_error": 3.48
+        }
+      ]
+    },
+    {
+      "name": "VF10_en_film_b1e1dc20b9.mp4",
+      "bytes": 6056680,
+      "sha256": "edc0ce4f32d2a78353f1bbae2106f13088a62ee335a8128169398654e3d395f7",
+      "duration": 10.5,
+      "video": "h264",
+      "size": [
+        1080,
+        1920
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 252,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.73,
+      "peak_db": -3.19,
+      "decode": "passed",
+      "sku": "VF10",
+      "template": "film",
+      "language": "en",
+      "render_seconds": 13.985,
+      "tail_seconds": 1.659,
+      "cues": [
+        {
+          "text": "Set the table for a quiet evening.",
+          "start": 0.56,
+          "end": 2.549,
+          "audio_correlation": 0.999555,
+          "caption_first_frame_ms": 23.33
+        },
+        {
+          "text": "Light the wick and watch the amber glass glow.",
+          "start": 2.729,
+          "end": 5.3187,
+          "audio_correlation": 0.999043,
+          "caption_first_frame_ms": 20.96
+        },
+        {
+          "text": "Cedar fills the room.",
+          "start": 5.4987,
+          "end": 6.7605,
+          "audio_correlation": 0.999766,
+          "caption_first_frame_ms": 1.33
+        },
+        {
+          "text": "Take a moment before dinner begins.",
+          "start": 6.9405,
+          "end": 8.8405,
+          "audio_correlation": 0.999844,
+          "caption_first_frame_ms": 17.79
+        }
+      ],
+      "preview_comparison": [
+        {
+          "frame": 22,
+          "mean_abs_error": 3.67
+        },
+        {
+          "frame": 106,
+          "mean_abs_error": 3.429
+        },
+        {
+          "frame": 168,
+          "mean_abs_error": 3.49
+        },
+        {
+          "frame": 241,
+          "mean_abs_error": 3.709
+        }
+      ]
+    },
+    {
+      "name": "VideoFlow-demo.mp4",
+      "bytes": 8179487,
+      "sha256": "6608e6baf8289526cdd8e16b933b240ea2c359b2c743e8aa4d8ba2e80c18f1bf",
+      "duration": 49.333333,
+      "video": "h264",
+      "size": [
+        1920,
+        1080
+      ],
+      "pixel_format": "yuv420p",
+      "fps": "24/1",
+      "frames": 1184,
+      "audio": "aac",
+      "sample_rate": "48000",
+      "rms_db": -19.7,
+      "peak_db": -3.66,
+      "decode": "passed"
+    }
+  ]
+}

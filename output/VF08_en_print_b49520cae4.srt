@@ -1,0 +1,15 @@
+﻿1
+00:00:00,560 --> 00:00:02,465
+Your afternoon matcha starts here.
+
+2
+00:00:02,645 --> 00:00:04,586
+Sift a spoonful into a warm bowl.
+
+3
+00:00:04,766 --> 00:00:06,611
+Add water and whisk in a zigzag.
+
+4
+00:00:06,791 --> 00:00:08,690
+Watch a fine layer of foam appear.

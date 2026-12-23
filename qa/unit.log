@@ -1,0 +1,14 @@
+test_bad_workbook_and_dupe_headers (__main__.TestFlow.test_bad_workbook_and_dupe_headers) ... ok
+test_csv_mixed (__main__.TestFlow.test_csv_mixed) ... ok
+test_isolation_retry (__main__.TestFlow.test_isolation_retry) ... ok
+test_local_llm (__main__.TestFlow.test_local_llm) ... ok
+test_long_copy (__main__.TestFlow.test_long_copy) ... ok
+test_queue_restart_snapshot (__main__.TestFlow.test_queue_restart_snapshot) ... ok
+test_security (__main__.TestFlow.test_security) ... ok
+test_seed_scope (__main__.TestFlow.test_seed_scope) ... ok
+test_xlsx_and_matching (__main__.TestFlow.test_xlsx_and_matching) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.889s
+
+OK

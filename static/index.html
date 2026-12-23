@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VideoFlow · 商品视频工作台</title>
+<link rel="icon" href="/static/mark.svg">
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/motion.js"></script><script defer src="/static/app.js"></script>
+</head>
+<body>
+<header>
+  <h1><img src="/static/mark.svg" alt="">VideoFlow</h1>
+  <nav><button id="workspace" class="active"><i data-icon="studio"></i>创作台</button><button id="jobs"><i data-icon="stack"></i>导出任务 <b id="jobcount"></b></button></nav>
+  <span class="spacer"></span>
+  <span id="local"><span></span>本地运行</span>
+  <button id="import" class="outline"><i data-icon="import"></i>导入商品</button>
+  <button id="batch" class="primary"><i data-icon="export"></i>批量导出 <b id="batchcount"></b></button>
+</header>
+<main>
+  <aside id="library">
+    <div class="row libtitle"><h2>商品库 <small id="total"></small></h2><button id="scope" class="subtle"></button></div>
+    <label class="search"><i data-icon="search"></i><input type="search" id="query" placeholder="搜索商品、品牌或 SKU" aria-label="搜索商品"></label>
+    <div class="row checkrow"><label><input type="checkbox" id="all">全选</label><span id="picked"></span></div>
+    <section id="list" aria-label="商品列表"></section>
+    <button id="match" class="librarybottom"><i data-icon="image"></i><span>批量匹配图片</span></button>
+  </aside>
+  <section id="player" aria-label="动态预览">
+    <div class="row playerhead"><h2><i data-icon="screen"></i>画面预览</h2><span>9:16 <em>·</em> 1080 × 1920</span></div>
+    <section id="stage"><canvas id="screen" aria-label="当前商品视频" width="1080" height="1920"></canvas><button id="missing" hidden></button></section>
+    <div class="transport">
+      <div class="row playercontrols">
+        <div class="time"><output id="time">00:00</output> / <output id="duration">00:00</output></div>
+        <div class="playgroup"><button id="prev" title="上一镜" aria-label="上一镜"><i data-icon="prev"></i></button><button id="play" aria-label="播放预览" title="播放预览"></button><button id="next" aria-label="下一镜" title="下一镜"><i data-icon="next"></i></button></div>
+        <div><button id="mute" title="静音" aria-label="静音"><i data-icon="sound"></i></button><button id="full" aria-label="全屏" title="全屏"><i data-icon="full"></i></button></div>
+      </div>
+      <div class="timeline"><div id="reel"></div><canvas id="wave" aria-hidden="true" width="1080" height="38"></canvas><span id="head"></span><input id="seek" type="range" min="0" max="1000" value="0" aria-label="预览进度"></div>
+    </div>
+    <audio id="sound"></audio>
+  </section>
+  <aside id="editor">
+    <div class="row edithead"><h2>视频编辑</h2><span id="saveState" role="status"></span></div>
+    <div id="fields">
+      <section class="block theme">
+        <div class="row"><h3>画面模板</h3><span id="shots"></span></div>
+        <div id="templates">
+          <button data-style="film"><canvas width="288" height="512"></canvas><span>光影大片</span></button>
+          <button data-style="print"><canvas width="288" height="512"></canvas><span>杂志留白</span></button>
+          <button data-style="beat"><canvas width="288" height="512"></canvas><span>律动快切</span></button>
+        </div>
+      </section>
+      <section class="block details">
+        <div class="row"><h3>商品信息</h3><button id="replace" class="text"><i data-icon="image"></i>更换图片</button></div>
+        <div class="twocol"><label>商品名称<input data-key="name" maxlength="72"></label><label>价格<input data-key="price" maxlength="26"></label></div>
+        <div class="twocol"><label>商品卖点<input data-key="feature" maxlength="90"></label><label>品牌<input data-key="brand" maxlength="40"></label></div>
+        <input id="imagefile" hidden type="file" accept="image/jpeg,image/png,image/webp">
+      </section>
+      <section class="block script">
+        <div class="row"><h3>口播与字幕</h3><button class="text" id="copy"><i data-icon="magic"></i>生成文案</button></div>
+        <div class="scriptbox"><textarea data-key="copy" aria-label="口播文案" maxlength="480" rows="4"></textarea>
+          <div class="row"><span id="origin"></span><span id="letters"></span></div>
+        </div>
+        <div class="voices">
+          <select data-key="lang" aria-label="语言"><option value="zh">中文</option><option value="en">English</option></select>
+          <select data-key="voice" aria-label="配音"></select>
+          <button id="listen" class="outline"><i data-icon="headset"></i>试听</button>
+        </div>
+        <div id="audioInfo" role="status"></div>
+        <div class="volume"><label>人声<input data-key="volume" aria-label="人声音量" type="range" min="0" max="100"><output></output></label><label>音乐<input data-key="music" type="range" aria-label="音乐音量" min="0" max="100"><output></output></label></div>
+      </section>
+      <section class="block extras"><label>商品 SKU<input data-key="sku" maxlength="48"></label><button id="delete" class="danger"><i data-icon="trash"></i>删除商品</button></section>
+    </div>
+    <div class="editorbottom"><button class="outline" id="approve"><i data-icon="check"></i>审核通过</button><button id="single" class="dark"><i data-icon="export"></i>导出当前视频</button></div>
+  </aside>
+</main>
+<dialog id="dialog" aria-labelledby="title"><div class="row modalhead"><h2 id="title"></h2><button aria-label="关闭" id="close"><i data-icon="close"></i></button></div><section id="modal"></section></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

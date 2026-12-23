@@ -1,0 +1,14 @@
+__pycache__/
+tmp/
+data/
+tools/
+runtime/
+vendor/
+models/
+bin/
+output/
+qa/
+.env
+.env.*
+.venv/
+*.py[cod]
