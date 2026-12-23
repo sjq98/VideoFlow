@@ -7,6 +7,8 @@ from products import SAMPLES
 qa=ROOT/'qa'
 @contextlib.contextmanager
 def isolated(port=17823):
+    (ROOT/'tmp').mkdir(exist_ok=True)
+    qa.mkdir(exist_ok=True)
     folder=Path(tempfile.mkdtemp(prefix='lab-',dir=ROOT/'tmp'))
     url=f'http://127.0.0.1:{port}'
     (folder/'cache').mkdir()

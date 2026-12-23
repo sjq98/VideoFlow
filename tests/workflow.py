@@ -44,7 +44,8 @@ with isolated(17824) as (folder,url),browser() as b:
     note('Price and template persisted across refresh')
     click('[data-style=film]');click('#approve')
     page.locator('#approve.approved').wait_for()
-    until(page,"document.querySelector('#duration').innerText!=='--:--'")
+    # A clean installation loads Kokoro and synthesizes the first track on demand.
+    until(page,"document.querySelector('#duration').innerText!=='--:--'",timeout=105000)
     click('#play');until(page,"document.querySelector('#sound').currentTime > .35")
     click('#play');click('#next');click('#mute');assert page.locator('audio').evaluate('a=>a.muted')
     note('Review, preview, seek and mute')
